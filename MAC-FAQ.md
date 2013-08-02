@@ -1,4 +1,6 @@
-*** How to increase the eclipse heap memory on mac ? **
+### How to increase the eclipse heap memory on mac ?
+***
+
 
 1. Go to eclipse directory and right click on eclipse icon 
 1. Select show package content 
