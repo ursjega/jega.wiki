@@ -48,5 +48,5 @@ How to merge  the branch manually  ?
     git checkout 1.2 
     git fetch origin
     git merge origin/1.0
-    incase any conflict run command gitmerge 
+    incase any conflict run command git mergetool 
     git push origin 1.2
