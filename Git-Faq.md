@@ -1,5 +1,14 @@
 Basic Questions 
 
+How to checkout code using http/https url ? 
+
+     git clone http://github.com/ursjega/jega   
+
+How to checkout code specific branch using http/https url?
+
+    git clone http://github.com/ursjega/jega  -b 1.2   
+
+
 How to revert the a single file  changes ? 
 
      git checkout filename 
@@ -8,13 +17,6 @@ How to revert the all changes ?
 
      git reset --hard 
 
-How to checkout code  ? 
-
-     git clone http://github.com/ursjega/jega   
-
-How to checkout code  particular branch ?
-
-    git clone http://github.com/ursjega/jega  -b 1.2   
 
 How to update the source code ? 
 
